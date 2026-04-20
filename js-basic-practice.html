@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>JS基础知识练习</title>
+    <style>
+        body { font-family: "微软雅黑"; padding: 20px; }
+        h1 { color: #2c3e50; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript 基础知识练习</h1>
+    <p>请按 F12 打开浏览器控制台，查看 JS 代码的运行结果</p >
+
+    <script>
+        // ========== 1. 变量的定义 ==========
+        console.log("===== 1. 变量定义 =====");
+        // var/let/const 三种声明方式
+        var studentName = "小明";
+        let age = 20;
+        const gender = "男"; // const 声明的常量不能被修改
+
+        console.log("姓名:", studentName);
+        console.log("年龄:", age);
+        console.log("性别:", gender);
+
+        // ========== 2. 变量类型 ==========
+        console.log("\n===== 2. 变量类型 =====");
+        let str = "我是字符串类型";
+        let num = 99;
+        let isPass = true;
+        let undef; // 未赋值，类型为 undefined
+        let emptyVal = null;
+        let obj = { subject: "JS", score: 90 };
+        let arr = ["HTML", "CSS", "JavaScript"];
+
+        console.log("str:", str, "类型:", typeof str);
+        console.log("num:", num, "类型:", typeof num);
+        console.log("布尔值:", isPass, "类型:", typeof isPass);
+        console.log("undefined:", undef, "类型:", typeof undef);
+        console.log("null:", emptyVal, "类型:", typeof emptyVal);
+        console.log("对象:", obj, "类型:", typeof obj);
+        console.log("数组:", arr, "类型:", typeof arr);
+
+        // ========== 3. 表达式 ==========
+        console.log("\n===== 3. 表达式 =====");
+        let a = 15;
+        let b = 4;
+
+        // 算术表达式
+        console.log("a + b =", a + b);
+        console.log("a - b =", a - b);
+        console.log("a * b =", a * b);
+        console.log("a / b =", a / b);
+        console.log("a % b =", a % b); // 取余
+
+        // 比较表达式
+        console.log("a > b:", a > b);
+        console.log("age >= 18:", age >= 18);
+
+        // 逻辑表达式
+        let isAdultMale = age >= 18 && gender === "男";
+        console.log("是否成年男性:", isAdultMale);
+
+        // ========== 4. 流程控制 ==========
+        console.log("\n===== 4. 流程控制 =====");
+        // if-else 分支
+        if (age >= 18) {
+            console.log("✅ 已成年");
+        } else {
+            console.log("❌ 未成年");
+        }
+
+        // for 循环
+        console.log("for 循环输出 1~5:");
+        for (let i = 1; i <= 5; i++) {
+            console.log("循环值:", i);
+        }
+
+        // while 循环
+        console.log("while 循环倒计时:");
+        let count = 3;
+        while (count > 0) {
+            console.log(count);
+            count--;
+        }
+
+        // ========== 5. 函数 ==========
+        console.log("\n===== 5. 函数 =====");
+        // 普通函数声明
+        function add(x, y) {
+            return x + y;
+        }
+        console.log("add(2, 3) =", add(2, 3));
+
+        // 匿名函数（函数表达式）
+        const multiply = function(x, y) {
+            return x * y;
+        };
+        console.log("multiply(4, 5) =", multiply(4, 5));
+
+        // 箭头函数
+        const subtract = (x, y) => x - y;
+        console.log("subtract(10, 4) =", subtract(10, 4));
+
+        // 带默认参数的函数
+        function greet(name = "同学") {
+            console.log(`你好，${name}！欢迎学习JS`);
+        }
+        greet();
+        greet(studentName);
+    </script>
+</body>
+</html>
